@@ -1,0 +1,7 @@
+Status: 200
+
+Body:
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NzI4ODQ0MiwiaWF0IjoxNzk3MjAyMDQyLCJqdGkiOiI2NDc0NzA0NzI2ZmY0MjdlYTYwNGQwNmIzMTk2MjQzMyIsInVzZXJfaWQiOjZ9.lzsiwa3snpKt_UpwZZX07eej2eBQ9t9cez5rkFfqoFI",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk3MjAyMzQyLCJpYXQiOjE3OTcyMDIwNDIsImp0aSI6ImU4NTkzODIyNzY0ZTQ3YzFiMjJkNmE3ZTEwMWY1YzlhIiwidXNlcl9pZCI6Nn0.ZGSzEUPkHwps5t-lDLKpdKOfe08ehbomkM-Bd5NJaUI"
+}
